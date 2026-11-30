@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase — Everyday essentials</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-mark">S</span> ShopEase</a>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="cart-button" id="cartToggle" aria-label="Open cart">
+      Cart <span id="cartCount">0</span> <span class="cart-icon">🛍</span>
+    </button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">GOOD THINGS, EVERY DAY</p>
+        <h1>Little things.<br><span>Big difference.</span></h1>
+        <p>Thoughtfully picked essentials for your everyday life. Discover something you'll love.</p>
+        <a class="primary-btn" href="#products">Explore collection <span>→</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle"></div>
+        <div class="hero-emoji">🛍️</div>
+        <span class="floating f1">✨</span>
+        <span class="floating f2">☀️</span>
+        <span class="hero-note">Curated for you</span>
+      </div>
+    </section>
+
+    <section class="shop-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Find your favourites</h2>
+        </div>
+        <p class="muted">Simple essentials, better everyday.</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="categoryFilters"></div>
+        <label class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+        </label>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-icon">🌱</div>
+      <div>
+        <p class="eyebrow">OUR LITTLE PROMISE</p>
+        <h2>Useful things, chosen with care.</h2>
+        <p>ShopEase is a small demo store made to bring simple, delightful essentials together. Explore, add your favourites and try the checkout preview.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home"><span class="logo-mark">S</span> ShopEase</a>
+    <p>Made for everyday moments. <span>© 2026 ShopEase demo</span></p>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow">YOUR BAG</p>
+        <h2>Shopping cart</h2>
+      </div>
+      <button class="icon-btn" id="closeCart" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary" id="cartSummary"></div>
+  </aside>
+
+  <dialog id="checkoutDialog" class="checkout-dialog">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">DEMO CHECKOUT</p>
+        <h2>Order preview</h2>
+      </div>
+      <button class="icon-btn" id="closeDialog" aria-label="Close checkout">×</button>
+    </div>
+    <div id="checkoutContent"></div>
+    <p class="demo-notice">This is a demonstration only. No payment is collected.</p>
+    <button class="primary-btn full" id="finishDemo">Place demo order</button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
